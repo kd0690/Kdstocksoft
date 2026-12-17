@@ -87,7 +87,7 @@ const StockIn = () => {
     const [currentPage, setCurrentPage] = useState(1);
     const [username, setUsername] = useState('');
     const [activeStates, setActiveStates] = useState({});
-    const rowsPerPage = 100;
+    const rowsPerPage = 10;
 
     // Modal/dialog state
     const [showModal, setShowModal] = useState(false);
