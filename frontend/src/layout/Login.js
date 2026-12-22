@@ -395,6 +395,7 @@ function Login() {
       <div className="left-panel">
         {/* <h1 style={{ color: '#00d6ab' }}><center>Stock Management Software</center></h1> */}
         <h1>BMP Systems</h1>
+         <h2>Testing Purpose</h2>
 
         <p
           style={{
