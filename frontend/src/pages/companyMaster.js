@@ -73,7 +73,7 @@ const CompanyMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/company';
+    const API_URL = 'https://kdstocksoft-ttpo.onrender.com/company';
 
     useEffect(() => {
 
@@ -92,10 +92,10 @@ const CompanyMaster = () => {
         const fetchDropdowns = async () => {
             try {
                 const [catRes, regRes, typeRes, addByRes] = await Promise.all([
-                    axios.get('https://kdstocksoft-u9z1.onrender.com/category'),
-                    axios.get('https://kdstocksoft-u9z1.onrender.com/region'),
-                    axios.get('https://kdstocksoft-u9z1.onrender.com/type'),
-                    axios.get('https://kdstocksoft-u9z1.onrender.com/user-helper'),
+                    axios.get('https://kdstocksoft-ttpo.onrender.com/category'),
+                    axios.get('https://kdstocksoft-ttpo.onrender.com/region'),
+                    axios.get('https://kdstocksoft-ttpo.onrender.com/type'),
+                    axios.get('https://kdstocksoft-ttpo.onrender.com/user-helper'),
                 ]);
                 setCategoryOptions(catRes.data);
                 setRegionOptions(regRes.data);

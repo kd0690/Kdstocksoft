@@ -33,10 +33,10 @@ import {
 import { MdInventory, MdReport } from "react-icons/md";
 import { IoMdTrendingUp, IoMdTrendingDown } from "react-icons/io";
 
-const API_STOCK = "https://kdstocksoft-u9z1.onrender.com/stock-dashboard";
-const API_STOCKIN = "https://kdstocksoft-u9z1.onrender.com/stock-in-dashboard";
-const API_STOCKOUT = "https://kdstocksoft-u9z1.onrender.com/stock-out-dashboard";
-const API_LOWSTOCK = "https://kdstocksoft-u9z1.onrender.com/low-stock";
+const API_STOCK = "https://kdstocksoft-ttpo.onrender.com/stock-dashboard";
+const API_STOCKIN = "https://kdstocksoft-ttpo.onrender.com/stock-in-dashboard";
+const API_STOCKOUT = "https://kdstocksoft-ttpo.onrender.com/stock-out-dashboard";
+const API_LOWSTOCK = "https://kdstocksoft-ttpo.onrender.com/low-stock";
 const monthNames = [
   "Jan",
   "Feb",
@@ -399,7 +399,7 @@ const DashboardPg = () => {
           <IoMdTrendingUp /> +2% from last month
         </span>
       ),
-      onClick: () => window.open("https://kdstocksoft.pages.dev/products", "_blank"),
+      onClick: () => window.open("https://kdteststocksoft.pages.dev/products", "_blank"),
     },
     {
       title: "Low Stock Items",
@@ -421,7 +421,7 @@ const DashboardPg = () => {
           <FaBolt /> Needs Attention
         </span>
       ),
-      onClick: () => window.open("https://kdstocksoft.pages.dev/low-stock", "_blank"),
+      onClick: () => window.open("https://kdteststocksoft.pages.dev/low-stock", "_blank"),
     },
     {
       title: "Out of Stock",
@@ -443,7 +443,7 @@ const DashboardPg = () => {
           <FaExclamationTriangle /> Urgent Action
         </span>
       ),
-      onClick: () => window.open("https://kdstocksoft.pages.dev/out-of-stock", "_blank"),
+      onClick: () => window.open("https://kdteststocksoft.pages.dev/out-of-stock", "_blank"),
     },
     {
       title: "Inventory Value",
@@ -465,7 +465,7 @@ const DashboardPg = () => {
           <IoMdTrendingUp /> +1.5% this quarter
         </span>
       ),
-      onClick: () => window.open("https://kdstocksoft.pages.dev/stock-summary", "_blank"),
+      onClick: () => window.open("https://kdteststocksoft.pages.dev/stock-summary", "_blank"),
     },
   ];
 

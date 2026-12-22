@@ -193,8 +193,8 @@ function MyProfile() {
             setLoadingActivities(true);
             setErrorActivities(null);
 
-            // Construct the API URL. Adjust 'https://kdstocksoft.pages.dev/' if your backend is on a different port/host.
-            const apiUrl = `https://kdstocksoft-u9z1.onrender.com/activities/${storedUsername}`;
+            // Construct the API URL. Adjust 'https://kdteststocksoft.pages.dev/' if your backend is on a different port/host.
+            const apiUrl = `https://kdstocksoft-ttpo.onrender.com/activities/${storedUsername}`;
 
             try {
                 const response = await fetch(apiUrl);

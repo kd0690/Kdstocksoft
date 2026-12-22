@@ -23,7 +23,7 @@ const RegionMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/region';
+    const API_URL = 'https://kdstocksoft-ttpo.onrender.com/region';
 
     useEffect(() => {
         // Fetch user info from localStorage

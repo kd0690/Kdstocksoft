@@ -20,7 +20,7 @@ const TopBar = () => {
 
   const handleLogout = () => {
     localStorage.clear(); // remove all keys
-    window.location.href = 'https://kdstocksoft.pages.dev/';
+    window.location.href = 'https://kdteststocksoft.pages.dev/';
   };
 
   const navigateMypofile = () => {

@@ -203,9 +203,9 @@ const EmailMarketing = () => {
     const fetchHelpers = async () => {
       try {
         const [categoryRes, typeRes, regionRes] = await Promise.all([
-          axios.get("https://kdstocksoft-u9z1.onrender.com/category"),
-          axios.get("https://kdstocksoft-u9z1.onrender.com/type"),
-          axios.get("https://kdstocksoft-u9z1.onrender.com/region"),
+          axios.get("https://kdstocksoft-ttpo.onrender.com/category"),
+          axios.get("https://kdstocksoft-ttpo.onrender.com/type"),
+          axios.get("https://kdstocksoft-ttpo.onrender.com/region"),
         ]);
         setCategoryOptions(categoryRes.data);
         setTypeOptions(typeRes.data);
@@ -222,7 +222,7 @@ const EmailMarketing = () => {
     const fetchCustomers = async () => {
       try {
         // Fetch a large result set (pagination optional)
-        const res = await axios.get("https://kdstocksoft-u9z1.onrender.com/customer", {
+        const res = await axios.get("https://kdstocksoft-ttpo.onrender.com/customer", {
           params: {
             // Empty params returns all by default
           },

@@ -27,7 +27,7 @@ const CategoryMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/category';
+    const API_URL = 'https://kdstocksoft-ttpo.onrender.com/category';
 
     useEffect(() => {
         // Fetch user info from localStorage

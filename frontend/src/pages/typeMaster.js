@@ -27,7 +27,7 @@ const TypeMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/type';
+    const API_URL = 'https://kdstocksoft-ttpo.onrender.com/type';
 
     useEffect(() => {
         // Fetch user info from localStorage

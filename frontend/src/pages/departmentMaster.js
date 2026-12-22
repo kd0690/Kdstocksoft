@@ -27,7 +27,7 @@ const DepartmentMaster = () => {
     ];
 
     const rowsPerPage = 10;
-    const API_URL = 'https://kdstocksoft-u9z1.onrender.com/department';
+    const API_URL = 'https://kdstocksoft-ttpo.onrender.com/department';
 
     useEffect(() => {
         // Fetch user info from localStorage
